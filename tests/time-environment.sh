@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # Test the $TIME environment variable.
 
 # Copyright (C) 2026 Free Software Foundation, Inc.

@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # Test the --append (-a) option.
 
 # Copyright (C) 2026 Free Software Foundation, Inc.

@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # Test that 'time' doesn't close standard error in the child process.
 
 # Copyright (C) 2026 Free Software Foundation, Inc.

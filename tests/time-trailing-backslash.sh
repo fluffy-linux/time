@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # Test 'time' with a trailing backslash in the format string.
 
 # Copyright (C) 2026 Free Software Foundation, Inc.
